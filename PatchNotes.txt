@@ -1,3 +1,16 @@
+> GREED UPDATE :
+- Added Greed
+- Revamped Prelude BGs
+- Added Prelude checkpoints
+- Optimized Ultraturn
+- Added Ultraturn Launcher
+- Changed settings
+- Added local storage
+- Added 1-S
+- Added seasonal events
+- Added Github compatibility
+- Added Dropbox compatibility
+
 > PRE-GREED UPDATE :
 - Added news
 - Improved settings
