@@ -1,3 +1,7 @@
+> HOTFIXES . . .
+- Added layer previews
+- Fixed having V1 get hit by their own Whiplash in Greed
+
 > GREED UPDATE :
 - Added Greed
 - Revamped Prelude BGs
