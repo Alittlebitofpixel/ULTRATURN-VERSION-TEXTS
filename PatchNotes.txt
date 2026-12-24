@@ -2,6 +2,7 @@
 - Added layer previews
 - Fixed having V1 get hit by their own Whiplash in Greed
 - Prelude now has their own button in the main menu
+- V2 uses whiplash
 
 > GREED UPDATE :
 - Added Greed
