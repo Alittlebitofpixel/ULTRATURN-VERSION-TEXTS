@@ -1,4 +1,4 @@
-> POST-GREED ADDITIONS & HOTFIXES
+> Greed hotfixes & additions
 - Added control sheet to menu
 - Fixed being able to undo mid-turn
 - Added return to menu option mid-game
