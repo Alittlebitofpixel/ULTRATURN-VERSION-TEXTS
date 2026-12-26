@@ -1,4 +1,6 @@
 > HOTFIXES . . .
+- Fixed being able to undo mid-turn
+- Added return to menu option mid-game
 - Added layer previews
 - Fixed having V1 get hit by their own Whiplash in Greed
 - Prelude now has their own button in the main menu
