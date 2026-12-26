@@ -1,4 +1,4 @@
-> HOTFIXES . . .
+> POST=GREED ADDITIONS & HOTFIXES
 - Fixed being able to undo mid-turn
 - Added return to menu option mid-game
 - Added layer previews
